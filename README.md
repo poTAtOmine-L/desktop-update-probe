@@ -1,8 +1,8 @@
 # 旅途未完·丰缘篇
 
-**[下载游戏 · Windows 64 位](<https://github.com/poTAtOmine-L/desktop-update-probe/releases/download/v6.0.16.3/Journey-Hoenn-Full.exe>)**　·　[本次更新](https://github.com/poTAtOmine-L/desktop-update-probe/releases/tag/v6.0.16.3)
+**[下载游戏 · Windows 64 位](<https://github.com/poTAtOmine-L/desktop-update-probe/releases/download/v6.0.17.3/Journey-Hoenn-Full.exe>)**　·　[本次更新](https://github.com/poTAtOmine-L/desktop-update-probe/releases/tag/v6.0.17.3)
 
-Windows 64 位 · 非官方同人游戏 · 六馆正式版 6.0.16.3 · 主线开放至茵郁道馆
+Windows 64 位 · 非官方同人游戏 · 六馆正式版 6.0.17.3 · 主线开放至茵郁道馆
 
 原汁原味的绿宝石剧情体验，从未白镇再次出发，重温属于你的丰缘之旅。
 
@@ -37,13 +37,12 @@ Windows 64 位 · 非官方同人游戏 · 六馆正式版 6.0.16.3 · 主线开
 
 ## 下载与续档
 
-- **第一次玩**　只需下载上面的完整游戏，放进单独的可写文件夹。以后一直打开这个 EXE 即可。
-- **已用 GitHub 版 6.0.15.3**　打开原入口即可更新游戏本体。想在标题页查看进度、选择何时重启，请换用下面的轻量入口。
-- **单机版 6.0.15.3 或旧版 6.0.14.3**　请使用轻量入口升级，无需重新下载整个游戏。
+- **第一次玩**　下载上面的完整游戏，放进单独的可写文件夹，双击 EXE 启动。
+- **已用 6.0.16.3 自动更新版**　在开始界面点「下载补丁」，完成后点「更新并重启」，再点「确认重启」。本次补丁约 **1.87 MiB**。
+- **已用 GitHub 版 6.0.15.3**　继续打开原入口即可。保留整个游戏目录，更新后正常退出一次，入口会自动升级。
+- **单机版 6.0.15.3 或旧版 6.0.14.3**　[下载轻量更新入口](<https://github.com/poTAtOmine-L/desktop-update-probe/releases/download/v6.0.16.3/Journey-Hoenn-Update.exe>)，退出游戏后将它放在原 EXE 旁。保留原程序和存档，以后从轻量入口启动。
 
-[老玩家 · 下载轻量更新入口](<https://github.com/poTAtOmine-L/desktop-update-probe/releases/download/v6.0.16.3/Journey-Hoenn-Update.exe>)　退出游戏后，把它放在原 EXE 旁边，保留原程序和存档。以后从这个新入口启动。首次迁移在进入游戏前完成。
-
-更新前会自动备份存档和设置。已有上一版时，可按住 Shift 启动入口回退程序。补丁和清单由入口自动获取，不用手动下载。为兼容旧版，GitHub 的 Latest 标记仍指向 6.0.14.3。
+更新前会自动备份存档和设置。已有上一版时，可按住 Shift 启动入口回退程序。补丁和清单由入口自动获取。为兼容旧版，GitHub 的 Latest 标记仍指向 6.0.14.3。
 
 ## 按键
 
