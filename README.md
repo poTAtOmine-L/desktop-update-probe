@@ -1,6 +1,6 @@
 # 旅途未完·丰缘篇
 
-**[下载游戏 · Windows 64 位](<https://github.com/poTAtOmine-L/desktop-update-probe/releases/download/v6.0.17.3/Journey-Hoenn-Full.exe>)**　·　[本次更新](https://github.com/poTAtOmine-L/desktop-update-probe/releases/tag/v6.0.17.3)
+**[下载游戏 · Windows 64 位](<https://github.com/poTAtOmine-L/desktop-update-probe/releases/download/v8.0.4.3/Journey-Hoenn-Full.exe>)**　·　[本次更新](https://github.com/poTAtOmine-L/desktop-update-probe/releases/tag/v8.0.4.3)
 
 Windows 64 位 · 非官方同人游戏
 
